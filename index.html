@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Portfolio of Ramesh Suddu — front-end developer and software engineer.">
+  <title>Ramesh Suddu — Creative Developer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2309090b%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2258%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22%23b7ff3c%22>RS</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <nav class="nav" aria-label="Primary navigation">
+    <a class="brand" href="#top" aria-label="Ramesh Suddu home">RS<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a>
+      <a class="nav-cv" href="assets/Ramesh-Suddu-CV.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Available for opportunities</p>
+        <h1 id="hero-title"><span class="reveal-line">Ramesh</span><span class="reveal-line outline">Suddu<span class="period">.</span></span></h1>
+        <p class="hero-role">Creative <span>Front-End Developer</span></p>
+        <p class="hero-summary">I craft fast, accessible and memorable digital experiences — from first sketch to production.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="button button-ghost" href="mailto:ramesh.suddu@outlook.com">Let's talk <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Portrait of Ramesh Suddu">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-frame"><div class="portrait-shade"></div><img src="assets/profile.jpg" alt="Ramesh Suddu"></div>
+        <div class="floating-tag tag-one">React</div><div class="floating-tag tag-two">Python</div><div class="floating-tag tag-three">TypeScript</div>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span>01</span><div></div><span>05</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Skills">
+      <div class="ticker-track">
+        <span>React</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Python</span><i>✦</i><span>TypeScript</span><i>✦</i><span>REST APIs</span><i>✦</i><span>AWS</span><i>✦</i>
+        <span>React</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Python</span><i>✦</i><span>TypeScript</span><i>✦</i><span>REST APIs</span><i>✦</i><span>AWS</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <header class="section-header"><p class="section-kicker">01 / Selected work</p><h2>Built with purpose.<br><span>Designed for people.</span></h2></header>
+      <div class="project-list">
+        <article class="project-card" tabindex="0" data-accent="#b7ff3c">
+          <div class="project-number">01</div><div class="project-main"><p class="project-meta">AI • Web Application • 2025</p><h3>AI Product Finder</h3><p>Dynamic recommendations across 1,000+ products, with category discovery and saved comparisons.</p><div class="chips"><span>JavaScript</span><span>Node.js</span><span>Express</span></div></div>
+          <div class="project-stat"><strong>30%</strong><span>More user engagement</span></div><span class="project-arrow">↗</span>
+        </article>
+        <article class="project-card" tabindex="0" data-accent="#ff8a65">
+          <div class="project-number">02</div><div class="project-main"><p class="project-meta">EdTech • Assessment • 2023</p><h3>Automated Assessment</h3><p>A real-time evaluation platform processing thousands of submissions with instant feedback.</p><div class="chips"><span>Python</span><span>Flask</span><span>MySQL</span></div></div>
+          <div class="project-stat"><strong>60%</strong><span>Less grading time</span></div><span class="project-arrow">↗</span>
+        </article>
+        <article class="project-card" tabindex="0" data-accent="#82aaff">
+          <div class="project-number">03</div><div class="project-main"><p class="project-meta">Computer Vision • Security • 2023</p><h3>Face Recognition Attendance</h3><p>Biometric attendance for 300+ students daily, combining privacy-conscious automation and reliability.</p><div class="chips"><span>Python</span><span>OpenCV</span><span>MySQL</span></div></div>
+          <div class="project-stat"><strong>40%</strong><span>Less admin workload</span></div><span class="project-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <header class="section-header"><p class="section-kicker">02 / Experience</p><h2>Where I've<br><span>made an impact.</span></h2></header>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date"><span>2024</span><i>—</i><span>Now</span></div><div class="timeline-body"><p class="company">Amazon BRS1 · Bristol</p><h3>Recruiting Operations Specialist</h3><p>Diagnosing workflow and system issues across enterprise HR platforms, improving operational reliability and user experience.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date"><span>2024</span><i>—</i><span>2025</span></div><div class="timeline-body"><p class="company">Case Up Mobiles · Freelance</p><h3>Front-End Developer</h3><p>Built a complete responsive e-commerce and repair booking experience with secure payments and real-time scheduling.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date"><span>2020</span><i>—</i><span>2022</span></div><div class="timeline-body"><p class="company">BYJU'S · India</p><h3>Web Developer</h3><p>Created 20+ features for learning platforms used by 10,000+ users and improved maintainability through modular TypeScript components.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-grid">
+        <div><p class="section-kicker">03 / About</p><h2>Engineer mind.<br><span>Designer instinct.</span></h2></div>
+        <div class="about-copy"><p class="lead">I bridge thoughtful design and robust engineering to turn complex problems into clear, useful products.</p><p>My background spans front-end development, software engineering, cloud tools and computer vision. I’m energized by clean code, collaborative teams and details users may feel but never have to notice.</p><a class="text-link" href="mailto:ramesh.suddu@outlook.com">ramesh.suddu@outlook.com <span>↗</span></a></div>
+      </div>
+      <div class="info-grid">
+        <div class="info-card"><p>Education</p><strong>MSc Computing</strong><span>Cardiff University · 2:1</span><strong>BEng ECE</strong><span>JNT University · 2:1</span></div>
+        <div class="info-card skills-card"><p>Core stack</p><div class="skill-cloud"><span>React</span><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>Flask</span><span>HTML/CSS</span><span>MySQL</span><span>MongoDB</span><span>AWS</span></div></div>
+        <div class="info-card"><p>Certifications</p><strong>Front-End Developer</strong><span>Meta · Coursera · 2025</span><strong>AWS for Developers</strong><span>LinkedIn Learning · 2025</span></div>
+      </div>
+    </section>
+
+    <section class="contact"><p class="section-kicker">04 / Let's build</p><h2>Have an idea?</h2><a class="contact-link" href="mailto:ramesh.suddu@outlook.com">Let's make it real. <span>↗</span></a></section>
+  </main>
+  <footer><p>© <span id="year"></span> Ramesh Suddu</p><div><a href="https://linkedin.com/in/Ramesh-suddu/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/SudduRamesh" target="_blank" rel="noreferrer">GitHub ↗</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
